@@ -31,7 +31,11 @@
             ],
             "styles": [
               "src/styles.less"
+            ],
+            "scripts": [
+              "./node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"
             ]
+
           },
           "configurations": {
             "production": {
@@ -94,5 +98,8 @@
         }
       }
     }
+  },
+  "cli": {
+    "analytics": "e9d1828d-ec23-4fe8-a0b6-ff8634de322f"
   }
 }
